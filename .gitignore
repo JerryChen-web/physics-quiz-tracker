@@ -1,0 +1,44 @@
+node_modules/
+dist/
+.npm-cache/
+.env
+.env.local
+.DS_Store
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+dev-server.log
+dev-server.err.log
+*.log
+preview-server.log
+preview-server.err.log
+static-server.log
+static-server.err.log
+
+# private / source / personal
+private_source/
+raw_source/
+source_zip/
+results/
+history/
+user-data/
+quiz-history.json
+my-results.csv
+personal-notes.md
+作答回顧 _ iLearn_files/
+All_Lab_Q&A.zip
+作答回顧 _ iLearn_files.zip
+kirchhoff_review_site.zip
+統籌考.zip
+Web_test_myself.zip
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+scripts/__pycache__/
+
+# temporary reports
+scripts/report.json
+scripts/.question_assets.json
+public/questions.backup.json

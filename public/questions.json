@@ -1,0 +1,4626 @@
+[
+  {
+    "id": "lab15_16_resistor_capacitor_q001",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "self_check",
+    "questionText": "下圖為滑線惠司同電橋的線路示意圖，其中 R 為待測電阻。請將底下的名稱標示拖放至圖中相應儀器或元件的符號上。(注意：標示左上角的小圓圈務必放置在對應符號上，未放入有效區域將視為錯誤)",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q002",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "self_check",
+    "questionText": "在國際單位制(SI unit，相當於MKS制)下，電阻(Resistance)的單位為 [填空] 歐姆伏特特斯拉法拉安培 ，對應的縮寫符號為 [填空] VFΩTA 。",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "在國際單位制(SI unit，相當於MKS制)下，電阻(Resistance)的單位為 [歐姆]，對應的縮寫符號為 [Ω]。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q003",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "self_check",
+    "questionText": "請找出底下這些儀器的名稱。",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q004",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "self_check",
+    "questionText": "根據交流電路理論，電容器的容抗值與以下物理量的關係為何？",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "容抗值與電容值成 → 反比關係, 容抗值與交流電壓之振福成 → 沒有關係, 容抗值與交流電壓之頻率成 → 反比關係",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q005",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "self_check",
+    "questionText": "Lab15&16 電阻電容 第 5 題",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q005.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "numeric",
+    "officialAnswerText": "15 Ω ± 5 %",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為數值題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q006",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "self_check",
+    "questionText": "Lab15&16 電阻電容 第 6 題",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q006.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "numeric",
+    "officialAnswerText": "330 Ω ± 5 %",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為數值題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q007",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "multiple",
+    "questionText": "在普通物理實驗的《Exp.15 電阻》及《Exp.16 電容》中，我們要利用惠司同電橋來測量以下哪兩項物理量？(複選，答錯每個選項倒扣20%)",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q008",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "single",
+    "questionText": "利用惠司同電橋測量電阻器的電阻值時，電橋中央應接上哪一個裝置？",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q009",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "multiple",
+    "questionText": "在《Exp.15 電阻》及《Exp.16 電容》實驗中，我們在電路中使用了滑線電阻。以下關於其電阻值的敘述何者正確？(複選，答錯每個選項倒扣20%)",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, C, D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab15_16_resistor_capacitor_q010",
+    "chapterId": "lab15_16_resistor_capacitor",
+    "chapterTitle": "Lab15&16 電阻電容",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教講解標準電阻箱原理時，總共拔掉了幾個插栓？(答錯倒扣50%)",
+    "questionImage": "/questions/lab15_16_resistor_capacitor/lab15_16_resistor_capacitor_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "resistor",
+      "capacitor"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab17_kirchhoff_q001",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "self_check",
+    "questionText": "電錶若與待測之電路元件串聯，電流流經電錶時會產生壓降；電錶若與待測之電路元件並聯，電流會分流而流經電錶。由此可知，以電錶測量通過電路元件的電流時，探針需與此元件形成 [填空] 串聯並聯串並聯皆可 。以電錶測量跨越電路元件的電壓時，探針需與此元件成形 [填空] 串聯並聯串並聯皆可 。",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "電錶若與待測之電路元件串聯，電流流經電錶時會產生壓降； 電錶若與待測之電路元件並聯，電流會分流而流經電錶。 由此可知， 以電錶測量通過電路元件的電流時，探針需與此元件形成 [串聯]。 以電錶測量跨越電路元件的電壓時，探針需與此元件成形 [並聯]。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab17_kirchhoff_q002",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "self_check",
+    "questionText": "物理量通常具有單位，計算時單位必須統一才不會出錯。目前單位的表示國際上大多採用MSK制(即SI unit)。電流的MKS制單位為 [填空] 庫倫(C)歐姆(Ω)伏特(V)安培(A)法拉(F) 。電壓的MKS制單位為 [填空] 庫倫(C)歐姆(Ω)伏特(V)安培(A)法拉(F) 。電阻的MKS制單位為 [填空] 庫倫(C)歐姆(Ω)伏特(V)安培(A)法拉(F) 。",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "物理量通常具有單位，計算時單位必須統一才不會出錯。目前單位的表示國際上大多採用MSK制(即SI unit)。 電流的MKS制單位為 [安培(A)]。 電壓的MKS制單位為 [伏特(V)]。 電阻的MKS制單位為 [歐姆(Ω)]。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab17_kirchhoff_q003",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "self_check",
+    "questionText": "克希何夫定律中的接點定律(Junction rule)又稱電流定律。以下關於它的敘述，請判斷其真偽：接點定律是基於電荷守恆原理。[填空] 正確 True錯誤 False 此定律只適用在直流電路上，對交流電路不成立。[填空] 正確 True錯誤 False 流入一個接電的電流等於流出該接電的電流。[填空] 正確 True錯誤 False 一個線圈如果有4個接點，根據此定律可得到4條獨立的電流公式。[填空] 正確 True錯誤 False",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "克希何夫定律中的接點定律(Junction rule)又稱電流定律。以下關於它的敘述，請判斷其真偽： 接點定律是基於電荷守恆原理。[正確 True] 此定律只適用在直流電路上，對交流電路不成立。[錯誤 False] 流入一個接電的電流等於流出該接電的電流。[正確 True] 一個線圈如果有4個接點，根據此定律可得到4條獨立的電流公式。[錯誤 False]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab17_kirchhoff_q004",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "self_check",
+    "questionText": "克希何夫定律中的迴路定律(Loop rule)又稱電壓定律。以下關於它的敘述，請判斷其真偽：迴路定律是基於能量守恆原理。[填空] 正確 True錯誤 False 此定律只適用在直流電路上，對交流電路不成立。[填空] 正確 True錯誤 False 沿著一個封閉的迴路，電動勢提供之電能等於元件消耗之能量。[填空] 正確 True錯誤 False 一個線圈如果有4個接點，根據此定律可得到3條獨立的電流公式。[填空] 正確 True錯誤 False",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "克希何夫定律中的迴路定律(Loop rule)又稱電壓定律。以下關於它的敘述，請判斷其真偽： 迴路定律是基於能量守恆原理。[正確 True] 此定律只適用在直流電路上，對交流電路不成立。[錯誤 False] 沿著一個封閉的迴路，電動勢提供之電能等於元件消耗之能量。[正確 True] 一個線圈如果有4個接點，根據此定律可得到3條獨立的電流公式。[正確 True]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab17_kirchhoff_q005",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "self_check",
+    "questionText": "針對下圖的電路，請根據克希何夫定律，判斷以下敘述之真偽：此線圈有 [填空] 12345 條支流(branches)，[填空] 12345 個接點(junctions)，[填空] 12345 個迴路(loops)。根據克希何夫迴路定律，此線圈最多能寫出 [填空] 12345 條獨立的方程式。根據克希何夫接點定律，此線圈最多能寫出 [填空] 12345 條獨立的方程式。",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q005.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "針對下圖的電路，請根據克希何夫定律，判斷以下敘述之真偽： 此線圈有 [3] 條支流(branches)，[2] 個接點(junctions)，[2] 個迴路(loops)。 根據克希何夫迴路定律，此線圈最多能寫出 [2] 條獨立的方程式。 根據克希何夫接點定律，此線圈最多能寫出 [1] 條獨立的方程式。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab17_kirchhoff_q006",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "self_check",
+    "questionText": "下圖的電路中，ε=18.0 V，R1=2.0 Ω，R2=5.0 Ω，R3=20.0 Ω。若電流方向如圖中所示，根據克希何夫定律，電流可由課本的(7)~(9)式計算求得。代入以上參數後，求得的各分支電流大小為：電流 I1= [填空] +0.6-0.6+1.2-1.2+2.4-2.4+3.0-3.0 A電流 I2= [填空] +0.6-0.6+1.2-1.2+2.4-2.4+3.0-3.0 A電流 I3= [填空] +0.6-0.6+1.2-1.2+2.4-2.4+3.0-3.0 A",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q006.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "下圖的電路中，ε=18.0 V，R1=2.0 Ω，R2=5.0 Ω，R3=20.0 Ω。 若電流方向如圖中所示，根據克希何夫定律，電流可由課本的(7)~(9)式計算求得。代入以上參數後，求得的各分支電流大小為： 電流 I1= [0.6] A 電流 I2= [2.4] A 電流 I3= [+3.0] A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab17_kirchhoff_q007",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教量測到的待測電阻的電阻值為多少？(答錯倒扣50%)",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab17_kirchhoff_q008",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教在進行《線路一》示範時，量測的順序為以下何者？ (答錯倒扣50%)",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab17_kirchhoff_q009",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "single",
+    "questionText": "針對下圖線圈中的迴路ABGFA，哪一條是根據克西何夫迴路定律所得出的公式？",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab17_kirchhoff_q010",
+    "chapterId": "lab17_kirchhoff",
+    "chapterTitle": "Lab17 克希荷夫定律",
+    "type": "single",
+    "questionText": "針對下圖線圈中的迴路ABDCA，哪一條是根據克西何夫迴路定律所得出的公式？",
+    "questionImage": "/questions/lab17_kirchhoff/lab17_kirchhoff_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "kirchhoff"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab18_oscilloscope_q001",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "multiple",
+    "questionText": "以下哪幾項是《Exp.18 示波器的用法》的實驗目的？ (答錯每項倒扣10%)Which are the goals of Exp. 18 Oscilloscope?",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q001.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, B, C",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab18_oscilloscope_q002",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "self_check",
+    "questionText": "本學期實驗經常需要使用示波器、函數信號產生器及桌上型數位電錶。請將底下的三個儀器名稱標示，拖放置圖片中對應的儀器上。In the physics lab of this semester, we need to employ the oscilloscope, function generator and desk-top multimeter. Please drag and place the names of the instrument to the corresponding pictures.",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab18_oscilloscope_q003",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "self_check",
+    "questionText": "下圖為示波器的面板。請將底下各功能區的標示拖放至圖中相應的位置。(虛線範圍內才是有效區域)This picture shows the panel of a oscilloscope. Please choose the correct functions and place them into the corresponding dash-line-bounded areas.",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "image_label",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab18_oscilloscope_q004",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "self_check",
+    "questionText": "下圖為示波器面板的照片。請在最下方選取英文字母對應的元件標示，拖放至圖中的橘色區塊內。Please choose the correct item names below the picture, drag and place them on the corresponding orange areas.",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab18_oscilloscope_q005",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "single",
+    "questionText": "欲將待測訊號輸入示波器的Channel 1，應採用底下哪一種連線？What kind of cable/wire should we employ to input the unknown signal into channel one of the oscilloscope?",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "lab18_oscilloscope_q006",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "single",
+    "questionText": "下圖為示波器的電子束在螢幕上成像的示意圖，其中圓形代表螢幕，黑點代表電子束投射在螢幕上產生的光點。未加偏壓時，光點會落在螢幕中心。若電池的正負極的接法如圖中所示，則螢幕中心的光點應偏向何處？",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab18_oscilloscope_q007",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "self_check",
+    "questionText": "為此為示波器螢幕成像的示意圖，圓形代表螢幕，黑點為電子束打在螢幕上產生的亮點。欲使亮點向右下方偏移，則A、B兩處的電池應該怎麼接？請由下方圖片中挑選正確者拖放至對應的區域中。In this schematic plot, the circle represents the screen of the oscilloscope and the black dot indicates the bright spot where the electron beam hits the screen. To move the bright spot to the lower right on the screen, how should we connect the batteries at A and B? Please pick and drag the correct items to the corresponding area.",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q007.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "A B",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab18_oscilloscope_q008",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "self_check",
+    "questionText": "Lab18 示波器 第 8 題",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q008.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "numeric",
+    "officialAnswerText": "A : 2.0 B : 1000",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為數值題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab18_oscilloscope_q009",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "single",
+    "questionText": "在【Exp.18 示波器的用法】實驗中，如果輸入衰減鈕設定在 0.5 V/DIV，則底下螢幕中訊號的Vp-p 大小為何？In Exp.18 Oscilloscope, if the input attenuation knob is set at 0.5V/DIV, what is the Vp-p of the signal?",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab18_oscilloscope_q010",
+    "chapterId": "lab18_oscilloscope",
+    "chapterTitle": "Lab18 示波器",
+    "type": "single",
+    "questionText": "哪一區的按鍵/旋鈕是用來選擇輸出訊號的波形(wave form)?Which button or knob is used to select the wave form of the signal?",
+    "questionImage": "/questions/lab18_oscilloscope/lab18_oscilloscope_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "oscilloscope"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab19_ac_circuit_q001",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "self_check",
+    "questionText": "下圖為本學期實驗將會使用到的三種連接線，它們分別適用於不同的儀器與場合中。請將下方的三個名稱標示分別拖放置對應的連接線圖片中。(請準確放置，超出範圍視同錯誤)",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab19_ac_circuit_q002",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "self_check",
+    "questionText": "下圖為基本交流電路實驗中的線路圖。請在最底下找出對應的標示，拖放至圖中的四個元件上。(請準確拖放，未放入有效區域也算錯誤)",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab19_ac_circuit_q003",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "self_check",
+    "questionText": "底下這些常見的元件或儀器在電路中扮演的角色是主動或被動元件？電池：[填空] 被動主動 電阻器：[填空] 被動主動 電容器：[填空] 被動主動 電感器：[填空] 被動主動 函數信號產生器：[填空] 被動主動 直流電源供應器：[填空] 被動主動",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "底下這些常見的元件或儀器在電路中扮演的角色是主動或被動元件？ 電池：[主動] 電阻器：[被動] 電容器：[被動] 電感器：[被動] 函數信號產生器：[主動] 直流電源供應器：[主動]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab19_ac_circuit_q004",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "self_check",
+    "questionText": "在RLC串聯電路中，通過個元件的電流與電壓之間的相位關係為何？電阻器：[填空] 電流領先電壓90度電流與電壓同相位電流落後電壓90度 電容器：[填空] 電流領先電壓90度電流與電壓同相位電流落後電壓90度 電感器：[填空] 電流領先電壓90度電流與電壓同相位電流落後電壓90度",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "在RLC串聯電路中，通過個元件的電流與電壓之間的相位關係為何？ 電阻器：[電流與電壓同相位] 電容器：[電流領先電壓90度] 電感器：[電流落後電壓90度]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab19_ac_circuit_q005",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "single",
+    "questionText": "一訊號輸入示波器後，在螢幕上呈現的是 Vp-p為4伏的正弦波。若以數位電錶測量該訊號，電錶顯示的是方均根電壓，則讀數應為多少？",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab19_ac_circuit_q006",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "single",
+    "questionText": "台灣電力公司提供的是110伏、60赫茲的電壓，則其 Vp-p應為",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab19_ac_circuit_q007",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "multiple",
+    "questionText": "測量RLC串聯電路中某元件的電壓與電流，結果如圖所示。由圖可知，以下敘述何者正確？(答錯每項倒扣10%)",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "D",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, D, E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab19_ac_circuit_q008",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "single",
+    "questionText": "電容值為4.7 μF的電容器，在頻率1.6 kHz的交流電壓下，其容抗(capacitive reactance)最接近底下哪一個值？",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab19_ac_circuit_q009",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "single",
+    "questionText": "電感值為5.0 mH的電感器，在頻率1.6 kHz的交流電壓下，其感抗(inductive reactance)最接近底下哪一個值？",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab19_ac_circuit_q010",
+    "chapterId": "lab19_ac_circuit",
+    "chapterTitle": "Lab19 基本交流電路",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教在示範\"RLC串聯電路量測\"時，黑色接線是接在電感器哪個顏色的電極上？(答錯倒扣50%)",
+    "questionImage": "/questions/lab19_ac_circuit/lab19_ac_circuit_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "ac-circuit"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab20_rlc_resonance_q001",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "self_check",
+    "questionText": "此為RLC電路的示意圖。請由下方圖片中挑選四個正確的元件或裝置拖放至對應的區域中。",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab20_rlc_resonance_q002",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "self_check",
+    "questionText": "下圖為基本交流電路實驗中的線路圖。請在最底下找出對應的標示，拖放至圖中的四個元件上。(請準確拖放，未放入有效區域也算錯誤)",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab20_rlc_resonance_q003",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "self_check",
+    "questionText": "調整RLC串聯電路的輸入頻率，使其產生共振(resonance)時，下列關於電壓及電流的敘述何者為真？此時跨電阻器的有效電位差最大。[填空] 正確不正確 此時線圈的總阻抗值最小。[填空] 正確不正確 此時線圈中的有效電流為最大值。[填空] 正確不正確 此時電容器與電感器的電位差恰好相等。[填空] 正確不正確 此時跨電容器的有效電位差為零。[填空] 正確不正確",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "正確答案是： 調整RLC串聯電路的輸入頻率，使其產生共振(resonance)時，下列關於電壓及電流的敘述何者為真？ 此時跨電阻器的有效電位差最大。[正確] 此時線圈的總阻抗值最小。[正確] 此時線圈中的有效電流為最大值。[正確] 此時電容器與電感器的電位差恰好相等。[不正確] 此時跨電容器的有效電位差為零。[不正確]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab20_rlc_resonance_q004",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "self_check",
+    "questionText": "下圖為某個RLC串聯電路的頻率響應曲線圖。請問，以下那些敘述是正確的？橫軸為輸入之交流電壓的頻率。[填空] 正確不正確 縱軸為輸入之交流電壓的振幅。[填空] 正確不正確 線圈發生共振時，電阻器的電位差等於輸入之電壓。[填空] 正確不正確 線圈中的電阻值越大，共振頻率會... [填空] 越低越高不變 頻率響應曲線在線圈發生共振時達到峰值。[填空] 正確不正確",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "橫軸為輸入之交流電壓的頻率。[正確] 縱軸為輸入之交流電壓的振幅。[不正確] 線圈發生共振時，電阻器的電位差等於輸入之電壓。[正確] 線圈中的電阻值越大，共振頻率會... [不變] 頻率響應曲線在線圈發生共振時達到峰值。[正確]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab20_rlc_resonance_q005",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "self_check",
+    "questionText": "Lab20 RLC串聯共振 第 5 題",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q005.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "numeric",
+    "officialAnswerText": "總阻抗大小為 200 Ω(請四捨五入成整數) 相角為 0 度(請填入介於-180~180之整數)",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為數值題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab20_rlc_resonance_q006",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "multiple",
+    "questionText": "調整RLC串聯電路的輸入頻率，使其產生共振(resonance)時，以下關於能量的敘述何者為真？(每答錯一項倒扣20%)",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab20_rlc_resonance_q007",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "multiple",
+    "questionText": "圖為a、b兩個RLC串聯電路的頻率響應曲線圖，兩條曲線有相同的共振頻率及峰值。請判斷以下那些敘述是正確的？(每答錯一項倒扣20%)",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, C, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab20_rlc_resonance_q008",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教調整出來的共振頻率為多少？(答錯倒扣50%)",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab20_rlc_resonance_q009",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "multiple",
+    "questionText": "以下關於RLC共振電路的品質因數(quality factor)Q的敘述，何者為真？(答答錯一項倒扣20%)Which(es) of the following statements about the Q factor of an RLC circuit are correct?",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, B, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab20_rlc_resonance_q010",
+    "chapterId": "lab20_rlc_resonance",
+    "chapterTitle": "Lab20 RLC串聯共振",
+    "type": "self_check",
+    "questionText": "一RLC串聯電路是由200 Ω 的電阻器，10 mH的電感器，及4.7 μF的電容器所組成。欲使此電路產生共振，則輸入之交流電壓頻率應為多少Hz？(答案需準至個位數)",
+    "questionImage": "/questions/lab20_rlc_resonance/lab20_rlc_resonance_q010.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "numeric",
+    "officialAnswerText": "733.3",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "rlc",
+      "resonance"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為數值題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab21_magnetic_field_q001",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "self_check",
+    "questionText": "請完成以下關於必歐‧沙伐定律(Biot-Savart law)的敘述：磁場大小與距離的[填空] 一次方二次方三次方 成反比磁場方向[填空] 垂直平行 於與電流方向磁場方向[填空] 垂直平行 於電流與觀測者的連線磁場大小與電流大小成正比。[填空] 正確不正確 此定律為只適用於長直導線上。[填空] 正確不正確",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "正確答案是： 請完成以下關於必歐‧沙伐定律(Biot-Savart law)的敘述： 磁場大小與距離的[二次方]成反比 磁場方向[垂直]於與電流方向 磁場方向[垂直]於電流與觀測者的連線 磁場大小與電流大小成正比。[正確] 此定律為只適用於長直導線上。[不正確]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab21_magnetic_field_q002",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "self_check",
+    "questionText": "在《APP量測磁場》實驗中，以下為校正手機感測器依序採用的步驟，它們的目的分別為何？",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "正確答案是： 1. 打開APP，取磁鐵在手機四周移動 → 找出手機的磁感應器位置, 2. 將手機放在Helmholtz線圈中，並打開APP按下黃色鍵 → 除去環境磁場, 3. Helmholtz線圈通反向電流，並找出磁場最小處 → 找出線圈中心位置, 4. Helmholtz線圈通同向電流並紀錄磁場 → 找出手機磁感測器之校正係數",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab21_magnetic_field_q003",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "multiple",
+    "questionText": "針對《APP量測磁場》實驗，以下哪些敘述與實驗目的或步驟有關？(答錯每個選項倒扣20%)",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q003.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "E",
+      "F"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, C, E, F",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab21_magnetic_field_q004",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "multiple",
+    "questionText": "以下何者為磁場(magnetic field)的單位？(答錯每一項倒扣20%)",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q004.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "C",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab21_magnetic_field_q005",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "multiple",
+    "questionText": "以下關於地球磁場的敘述何者正確？(每答錯一個選項倒扣20%)",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, C, D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab21_magnetic_field_q006",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "single",
+    "questionText": "此裝置是要用來提供哪一種物理量？ What is the physical quantity provided by this instrument?",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab21_magnetic_field_q007",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "multiple",
+    "questionText": "以下關於在《APP量測磁場》實驗中使用的Helmholtz線圈的描述，那些是正確的？(每答錯一個選項倒扣20%)",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, C, D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab21_magnetic_field_q008",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教使用軟體 Excel 做「亥姆霍茲線圈校正」時，其校正係數為多少？(答錯倒扣50%)",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab21_magnetic_field_q009",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "multiple",
+    "questionText": "在《Exp.21 APP量測磁場》實驗中，除了手機之外，還會用到底下哪些儀器或設備？(答錯每個選項倒扣10%)",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "answer": [
+      "B",
+      "D",
+      "E",
+      "F",
+      "H"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, D, E, F, H",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "lab21_magnetic_field_q010",
+    "chapterId": "lab21_magnetic_field",
+    "chapterTitle": "Lab21 量測磁場",
+    "type": "multiple",
+    "questionText": "以下關於環形線圈產生的磁場，那些描述是錯誤的？(每答錯一個選項倒扣20%)",
+    "questionImage": "/questions/lab21_magnetic_field/lab21_magnetic_field_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "magnetic-field"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab22_pasco_induction_q001",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "self_check",
+    "questionText": "在《Exp.22 電磁感應》實驗中，基本安裝與設定包含以下步驟(未按順序)：A. 將SW750介面匣與電腦相連 B. 開啟電腦上的電磁感應程式C. 打開SW750介面匣電源D. 將電壓感應器分別與SW750介面匣及感測線圈相連請按照實驗的順序，將代表上述步驟的英文字母標示拖拉至下圖對應的方框中。",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab22_pasco_induction_q002",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "self_check",
+    "questionText": "在《Exp.22 電磁感應》實驗中，以下步驟是關於讀取與分析數據(未按順序)：A. 讓磁棒由線圈上方自由落下 B. 啟動程式的記錄功能C. 紀錄下兩個峰的面積D. 以滑鼠圈選欲分析的曲線面積範圍請按照實驗的順序，將代表上述步驟的英文字母標示拖拉至下圖對應的方框中。",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab22_pasco_induction_q003",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "self_check",
+    "questionText": "上圖為《Exp.22 電磁感應》實驗量測結果在電腦螢幕上呈現的圖形。請回答以下問題：",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "此圖之橫軸代表的物理量為 → 時間, 圖中曲線下面積代表的物理量為 → 磁通量, 此圖之縱軸代表的物理量為 → 電壓",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab22_pasco_induction_q004",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "self_check",
+    "questionText": "在《Exp.22 電磁感應》實驗中，單一磁棒通過線圈後，針對電腦擷取數據繪製的圖形，請判斷以下敘述是否正確：",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "圖形應該左右對稱 → 錯誤, 圖中曲線應該左邊為負右邊為正 → 錯誤, 圖中曲線應該會通過零點 → 正確, 左右圖形曲線下面積應該相等 → 正確, 左邊圖形峰值的絕對值應該大於右邊 → 錯誤",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab22_pasco_induction_q005",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "single",
+    "questionText": "《Exp.22 電磁感應》實驗的目的是要驗證哪一個物理定律？",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab22_pasco_induction_q006",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "multiple",
+    "questionText": "在《Exp.22 電磁感應》實驗中，我們如下圖所示讓磁鐵垂直落下穿過線圈，並量測產生的感應電動勢(induced emf)。請問以下敘述何者不正確？(答錯每個選項倒扣10%)",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab22_pasco_induction_q007",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "single",
+    "questionText": "以下哪一個是磁通量(magnetic flux)的單位？",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab22_pasco_induction_q008",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "single",
+    "questionText": "在本次實驗的示範影片中，助教在線圈上插入一紙筒的目地為何？",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab22_pasco_induction_q009",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "multiple",
+    "questionText": "在《Exp.22 電磁感應》實驗中，除了磁鐵之外，還會用到底下哪些儀器或設備？(答錯每個選項倒扣10%)",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": [
+      "E",
+      "F"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "E, F",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab22_pasco_induction_q010",
+    "chapterId": "lab22_pasco_induction",
+    "chapterTitle": "Lab22 Pasco電磁感應",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，出現在程式畫面的最大電壓數值為多少？(答錯倒扣50%)",
+    "questionImage": "/questions/lab22_pasco_induction/lab22_pasco_induction_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "induction"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q001",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "self_check",
+    "questionText": "下圖為《APP馬呂士定律實驗》的架構示意圖。請在最底下選取正確的標示，拖放至光學台上對應的4個元件上。(請準確放置，超出有效範圍將視為錯誤)",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab23_malus_law_q002",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "multiple",
+    "questionText": "以下那些敘述與《APP 馬呂士定律》實驗的內容無關？(複選，每答錯一個選項倒扣20%)",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q002.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": [
+      "C",
+      "F"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C, F",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q003",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "multiple",
+    "questionText": "以下關於電磁波(electromagnetic wave)的特性之敘述，何者正確？(答錯每一項倒扣20%)",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q003.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, B, E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q004",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "multiple",
+    "questionText": "下圖的科博館立體眼鏡是由一組穿透軸(transmission axes)互相垂直的偏振片所組成，穿透軸的方向分別標示在鏡片的兩側，如途中箭頭所示。如下圖所示，此立體眼鏡兩眼看到的亮度大致相同，則以下哪些可能是入射光的偏振方向？(複選，答錯每個選項倒扣20%) The 3D glasses from the Science Museum consist of a pair of polarizers with their transmission axes (indicated by the arrows on both sides) perpendicular to each other. If the transparencies of both sides of the glasses are approximately equal, which of the following can be the polarization direction of the incident light?",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q004.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q005",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "multiple",
+    "questionText": "以下那些是非偏振光(unpolarized light)？(答錯每一項倒扣20%)",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, C, E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q006",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "single",
+    "questionText": "本實驗是利用手機內建的光感測器來偵測哪一個物理量？",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q007",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "single",
+    "questionText": "在《APP馬呂士定律實驗》中，若檢偏片與起偏片的穿透軸夾角為30°，則通過檢偏片後的光強度是通過之前的幾倍？",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q008",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "single",
+    "questionText": "在《APP馬呂士定律實驗》中，若檢偏片與起偏片的穿透軸夾角為90°，在兩者之間插入第三塊偏振片，且第三塊偏振片的穿透軸與起偏片及檢偏片的穿透軸都夾45°，則通過檢偏片的光強度是通過起偏片的幾倍？",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q009",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教在使用軟體 Excel 作圖時，夾角40度對應到的照度值為多少Lux？(答錯倒扣50%)",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab23_malus_law_q010",
+    "chapterId": "lab23_malus_law",
+    "chapterTitle": "Lab23 馬呂士定律",
+    "type": "self_check",
+    "questionText": "在《APP馬呂士定律實驗》中，欲使穿過檢偏片後的光強度為穿過前的一半，則檢偏片與起偏片的穿透軸的夾角應該為多少度(°)？(答案請四捨五入至小數點後一位)",
+    "questionImage": "/questions/lab23_malus_law/lab23_malus_law_q010.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "numeric",
+    "officialAnswerText": "45.0",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "malus-law"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為數值題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab24_brewster_angle_q001",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "self_check",
+    "questionText": "下圖為《Exp.24 APP布魯斯特角》實驗的架構示意圖。請在最底下選取對光學台上四個元件的標示，拖放至圖中正確的位置。(注意：請準確放置，超出有效範圍將視為錯誤)The figure below shows the experimental setup of Exp.24 Brewster's Angle. For the four elements on the table base, please find the corresponding labels at the bottom and drag them to the correct positions on the figure. (Warning: Placing labels out of range will be considered invalid answer)#LSR = laser 雷射#PL = polarizer 偏振片#CYL = cylindrical lens 圓柱透鏡#PGL = Plano-convex glass lens 平凸玻璃磚#BS = beam splitter 分光鏡#SL = slit 狹縫片",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "image_label",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab24_brewster_angle_q002",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "self_check",
+    "questionText": "請判斷以下關於布魯斯特角(Brewster angle)的敘述是否正確：Please determine if the following statements about Brewster's angle are correct:偏振方向平行介面的光以布魯斯特角入射時，會完全反射。Light incident with its polarization parallel to the interface will be completely reflected. [填空] 正確 correct不正確 incorrect 入射角為布魯斯特角時，以旋轉的偏振片觀測透射光，在某個角度會完全暗掉。If the light incidents at Brewster's angle and the transmitted light is observed through a rotating polarizer, there will be no transmission when the polarizer is at a certain orientation.[填空] 正確 correct不正確 incorrect 入射角為布魯斯特角時，反射光會垂直於折射光。When light incidents at Brewster's angle, the reflected and refracted lights are perpendicular to each other.[填空] 正確 correct不正確 incorrect 偏振方向平行介面的光以布魯斯特角入射時，會完全透射。Light incident with its polarization parallel to the interface will have 100% transmission.[填空] 正確 correct不正確 incorrect 同樣由空氣中入射，材料的折射率越大，對應的布魯斯特角也越大。When light incidents from air, the larger the refraction index of the medium, the larger the Brewster angle.[填空] 正確 correct不正確 incorrect",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "正確答案是： 請判斷以下關於布魯斯特角(Brewster angle)的敘述是否正確： Please determine if the following statements about Brewster's angle are correct: 偏振方向平行介面的光以布魯斯特角入射時，會完全反射。 Light incident with its polarization parallel to the interface will be completely reflected. [不正確 incorrect] 入射角為布魯斯特角時，以旋轉的偏振片觀測透射光，在某個角度會完全暗掉。 If the light incidents at Brewster's angle and the transmitted light is observed through a rotating polarizer, there will be no transmission when the polarizer is at a certain orientation. [正確 correct] 入射角為布魯斯特角時，反射光會垂直於折射光。 When light incidents at Brewster's angle, the reflected and refracted lights are perpendicular to each other. [正確 correct] 偏振方向平行介面的光以布魯斯特角入射時，會完全透射。 Light incident with its polarization parallel to the interface will have 100% transmission. [不正確 incorrect] 同樣由空氣中入射，材料的折射率越大，對應的布魯斯特角也越大。 When light incidents from air, the larger the refraction index of the medium, the larger the Brewster angle. [正確 correct]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab24_brewster_angle_q003",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "self_check",
+    "questionText": "當一非偏振光(unpolarized light)從空氣中以布魯斯特角入射至水平放置的玻璃板後，When an unpolarized light incidents from air to a horizontal glass plate at Brewster's angle, 反射光的偏振狀態為：The polarization status of the reflected light: [填空] 完全為水平偏振光 100% horizontal polarization完全為鉛直偏振光 100% vertical polarization包含水平及鉛直偏振光 mixture of both polarizations 折射光的偏振狀態為：The polarization status of the refracted light:[填空] 完全為水平偏振光 100% horizontal polarization完全為鉛直偏振光 100% vertical polarization包含水平及鉛直偏振光 mixture of both polarizations",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "正確答案是： 當一非偏振光(unpolarized light)從空氣中以布魯斯特角入射至水平放置的玻璃板後， When an unpolarized light incidents from air to a horizontal glass plate at Brewster's angle, 反射光的偏振狀態為： The polarization status of the reflected light: [完全為水平偏振光 100% horizontal polarization] 折射光的偏振狀態為： The polarization status of the refracted light: [包含水平及鉛直偏振光 mixture of both polarizations]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab24_brewster_angle_q004",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "self_check",
+    "questionText": "在《Exp.24 APP布魯斯特角》實驗中，In Exp.24 Brewster's Angle, 偏振片在擺放時，應使其穿透軸平行哪個方向？The polarizer should be placed with its transmission axis parallel to which direction? [填空] 水平 horizontal鉛直 vertical 小圓柱透鏡在擺放時，應使其長軸平行於哪個方向？The cylindrical lens should be placed with its axis parallel to which direction? [填空] 水平 horizontal鉛直 vertical 半圓住玻璃磚在擺放時，其長方形剖面平行於哪個方向？The plano-convex glass lens should be placed with it rectangular plane parallel to which direction?[填空] 水平 horizontal鉛直 vertical",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "正確答案是： 在《Exp.24 APP布魯斯特角》實驗中， In Exp.24 Brewster's Angle, 偏振片在擺放時，應使其穿透軸平行哪個方向？ The polarizer should be placed with its transmission axis parallel to which direction? [水平 horizontal] 小圓柱透鏡在擺放時，應使其長軸平行於哪個方向？ The cylindrical lens should be placed with its axis parallel to which direction? [水平 horizontal] 半圓住玻璃磚在擺放時，其長方形剖面平行於哪個方向？ The plano-convex glass lens should be placed with it rectangular plane parallel to which direction? [鉛直 vertical]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab24_brewster_angle_q005",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "multiple",
+    "questionText": "以下關於電磁波特性的敘述，何者正確？(複選；答錯每一項倒扣20%)Which of the following statements about the properties of electromagnetic waves are true? (Multiple choices, 20% deduction for every mis-choice)",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, C, D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab24_brewster_angle_q006",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "multiple",
+    "questionText": "以下哪些屬於非偏振光(unpolarized light)？(複選；每答錯一項倒扣20%)Which of the following light are unpolarized lights? (Multiple choices, 20% deduction for every mis-choice)",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, C, D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab24_brewster_angle_q007",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "multiple",
+    "questionText": "以下何者與《Exp.24 APP布魯斯特角》實驗的目的或步驟密切相關？(複選；每答錯一項倒扣20%)In Exp.24 Brewster's Angle, which of the following are closely related to the goals or procedures of the experiment? (Multiple choices, 20% deduction for every mis-choice)",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, C, D, E, F",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab24_brewster_angle_q008",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "multiple",
+    "questionText": "本實驗中使用了小圓柱透鏡將點狀的雷射光投射成線狀光；以下哪些關於小圓柱透鏡的敘述是正確的？(複選；每答錯一個選項倒扣20%)In this experiment, a cylindrical lens is employed. Which of the following statements about the cylindrical lens is correct? (Multiple choices, 20% deduction for every mis-choice)",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab24_brewster_angle_q009",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "single",
+    "questionText": "[影片題]在本實驗的教學示範影片中，助教使用軟體 Excel 作圖時，角度70度對應到的照度值為多少Lux？(答錯倒扣50%)In the DEMO video, when the teaching assistant is make graph with Excel, what is the value of irradiance (in Lux) at the angle of 70° ? (50% deduction for incorrect answer)",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab24_brewster_angle_q010",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "self_check",
+    "questionText": "某玻璃的折射率為1.60，則光自空氣入射至該玻璃製成的平板時，布魯斯特角為多少度(°)？(只填數字，須四捨五入至小數點後一位)A glass plate has an index of refraction 1.60. When the light incident from air to this glass plate, what is the corresponding Brewster's angle (in degree) ? (Number only; rounded to the first digit behind decimal point)",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q010.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "numeric",
+    "officialAnswerText": "58.0",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為數值題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab24_brewster_angle_q011",
+    "chapterId": "lab24_brewster_angle",
+    "chapterTitle": "Lab24 布魯斯特角",
+    "type": "self_check",
+    "questionText": "在某次實驗中，光由空氣入射某壓克力材磚，量測發現其對應的布魯斯特角為55.0°，則該壓克力材料的折射率為何？(請填數字，須四捨五入至小數點後2位)In some experiment, light is allowed to incident from air to a acrylic block, and the measured Brewster's angle is 55.0°. What is the index of refraction for this acrylic block? (Number only; rounded to the second digit behind the decimal point)",
+    "questionImage": "/questions/lab24_brewster_angle/lab24_brewster_angle_q011.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "1.43",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "brewster-angle"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab25_slm_grating_q001",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "self_check",
+    "questionText": "在《Exp.25 SLM光柵繞射實驗》中，我們使用SLM來進行光繞射實驗，SLM是哪三個英文字的縮寫？In Exp.25 SLM - Diffraction of Grating, we use the instrument SLM to perform optical diffraction experiment. What are S, L and M stand for?S = [填空] SpatialSiliconSpectral , L = [填空] LaserLightLiquid Crystal , M = [填空] ModuleModulatorMonitor",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "S = Spatial L = Light M = Modulator",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab25_slm_grating_q002",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "self_check",
+    "questionText": "下圖為SLM實驗基本架構圖。請在最下方選取5個對應的元件標示，拖放至圖中寫有英文字母的橘色區塊中。(注意：標示必須放在對應的橘色區塊正中央，才算有效)Here is the experimental setup for SLM experiment. Please the correct five labels at the bottom and drag them to the corresponding letter-specified orange areas. (Warning: labels must be placed centered on the orange areas, otherwise it will be considered invalid answer)",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "laser spatial filter polarizer SLM analyzer",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab25_slm_grating_q003",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "self_check",
+    "questionText": "本實驗使用的空間光調制器(SLM)光源為雷射，In this experiment, the SLM used laser as light source,此雷射的波長為the wavelength of laser is [填空] 405 nm532 nm633 nm1024 nm ，此波長屬於的可見光波段的this wavelength belongs to the visible range of [填空] 綠光 green light紅光 red light藍光 blue light黃光 yellow light",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "此雷射的波長為 the wavelength of laser is [532 nm]， 此波長屬於的可見光波段的 this wavelength belongs to the visible range of [綠光 green light]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab25_slm_grating_q004",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "self_check",
+    "questionText": "空間光調制器(SLM)為矽基液晶(Liquid Crystal on Silicon)製作成的反射鏡矩陣，其中液晶具有特殊的光學行為： 1) 偏振方向與液晶晶軸方向垂直的光稱為 [填空] 非偏振光 (unpolarized wave)消散光 (evanescent wave)尋常光 (ordinary wave)非尋常光 (extraordinary wave) ，對應的折射率為 no，而偏振方向與液晶晶軸方向平行的光稱為 [填空] 非偏振光 (unpolarized wave)消散光 (evanescent wave)尋常光 (ordinary wave)非尋常光 (extraordinary wave) ，對應的折射率為 ne；通常 no 與 ne 數值並不相等。2) 這種折射率隨入射光偏振方向而變的光學特性稱為 [填空] 旋光性 (optical acrivity)雙折射 (birefringence)電光性 (electro-optic effect) 。",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "1) 偏振方向與液晶晶軸方向垂直的光稱為 [尋常光 (ordinary wave)]，對應的折射率為 no，而偏振方向與液晶晶軸方向平行的光稱為 [非尋常光 (extraordinary wave)]，對應的折射率為 ne；通常 no 與 ne 數值並不相等。 2) 這種折射率隨入射光偏振方向而變的光學特性稱為 [雙折射 (birefringence)]。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab25_slm_grating_q005",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "self_check",
+    "questionText": "本實驗採用的空間光調制器(SLM)在結構上為矽基液晶(liquid crystal on Silicon)製作的反射鏡矩陣。請回答以下關於此LCoS空間光調制器的問題：SLM是依靠改變 [填空] 環境溫度外加磁場外加電壓 來改變液晶的傾斜角。隨著液晶的傾斜角變化，折射率 no會 [填空] 維持不變隨之變化 ，折射率 ne會 [填空] 維持不變隨之變化 。實驗中調整液晶的傾斜角，利用兩種偏振光經歷的折射率大小不同，目的是要使兩種偏振光在經過液晶後會產生 [填空] 方向偏折相位延遲光強度差異 。",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q005.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "本實驗採用的空間光調制器(SLM)在結構上為矽基液晶(liquid crystal on Silicon)製作的反射鏡矩陣。請回答以下關於此LCoS空間光調制器的問題： SLM是依靠改變 [外加電壓] 來改變液晶的傾斜角。 隨著液晶的傾斜角變化，折射率 no會 [維持不變]，折射率 ne會 [隨之變化]。 實驗中調整液晶的傾斜角，利用兩種偏振光經歷的折射率大小不同，目的是要使兩種偏振光在經過液晶後會產生 [相位延遲]。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab25_slm_grating_q006",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "single",
+    "questionText": "角度可以用兩種單位表示：度(degree, ° )及徑度(radian, rad)，而 180° 等於 π (rad)，則 5° 相當於多少rad？",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab25_slm_grating_q007",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "single",
+    "questionText": "本實驗中採用了小角度近似(small-angle approximation)的概念，亦即當繞射角 θ 足夠小時，我們可以將 sinθ 近似成 θ ，但此處 θ 必須表示成徑度(radian)。請問：當 θ = 10° 時，以 θ 近似 sinθ 的百分誤差最接近底下哪個答案？",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab25_slm_grating_q008",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "single",
+    "questionText": "在教學示範影片的後半段，助教第二次打開EDK程式時，點選了選單中的哪一個實驗？In the DEMO video, after the teaching assistant open the EDK program for the second time, which experiment did he/she choose from the list of experiments?",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab25_slm_grating_q009",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "single",
+    "questionText": "在《SLM光柵繞射實驗》中，繞射亮紋滿足以下的光柵公式： d sin θm = m λ其中 d 為狹縫間距。在本實驗中，SLM矩陣的像素間距為 6.4 μm，而每個像素開口尺寸為 6.2 μm，則 d 的值應取多少？",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab25_slm_grating_q010",
+    "chapterId": "lab25_slm_grating",
+    "chapterTitle": "Lab25 SLM儀器介紹及光柵繞射",
+    "type": "multiple",
+    "questionText": "《Exp. 25 SLM─光柵繞射實驗》中，在固定其他條件下，以下那些措施會導致中央亮紋到第一亮紋的距離 Δy 變大？(答錯每一項倒扣20%)",
+    "questionImage": "/questions/lab25_slm_grating/lab25_slm_grating_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B",
+      "C",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B, C, E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "slm",
+      "grating"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab26_light_intensity_slm_q001",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "self_check",
+    "questionText": "下圖為SLM實驗基本架構圖。請在最下方選取5個對應的元件標示，拖放至圖中寫有英文字母的橘色區塊中。(注意：標示必須放在對應的橘色區塊正中央，才算有效)Here is the experimental setup for SLM experiment. Please the correct five labels at the bottom and drag them to the corresponding letter-specified orange areas. (Warning: labels must be placed centered on the orange areas, otherwise it will be considered invalid answer)",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab26_light_intensity_slm_q002",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "self_check",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，由於液晶的雙折射特性，尋常光(ordinary ray)與非尋常光(extraordinary ray)對應的折射率分別為 no 及 ne。(i) 在無外加電場下，液晶的 no 及 ne的大小關係為 no [填空] 大於等於變小 ne。(ii) 如果在垂直入射光的方向外加一個電場，隨著電場強度增加，no 的值會 [填空] 小於變大不變 。 ne 的值會 [填空] 小於變大不變 。",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "在《Exp.26 SLM-光強度的量測》實驗中，由於液晶的雙折射特性，尋常光(ordinary ray)與非尋常光(extraordinary ray)對應的折射率分別為 no 及 ne。 (i) 在無外加電場下，液晶的 no 及 ne的大小關係為 no [等於] ne。 (ii) 如果在垂直入射光的方向外加一個電場，隨著電場強度增加， no 的值會 [不變]。 ne 的值會 [變大]。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為配對題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab26_light_intensity_slm_q003",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "self_check",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，裝上起偏片及檢偏片後，雷射光穿過整個光學系統的透射率如課本(1)式所示：其中符號l 代表 [填空] 空間光調制器像素大小液晶層厚度的兩倍起偏片與檢偏片的厚度和 χ 代表 [填空] 撿偏片與液晶配像軸的夾角起偏片與液晶配像軸的夾角起偏片與撿偏片的夾角 β 代表 [填空] 撿偏片與液晶配像軸的夾角起偏片與液晶配像軸的夾角起偏片與撿偏片的夾角",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q003.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "在《Exp.26 SLM-光強度的量測》實驗中，裝上起偏片及檢偏片後，雷射光穿過整個光學系統的透射率如課本(1)式所示： 其中符號 l 代表 [液晶層厚度的兩倍] χ 代表 [起偏片與撿偏片的夾角] β 代表 [起偏片與液晶配像軸的夾角]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab26_light_intensity_slm_q004",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "self_check",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，欲使透射率由課本公式(1)簡化成課本公式(3)必須調整各元件之間的夾角，使得起偏片與檢偏片的夾角 χ 為 [填空] 030456090120180 度，而起偏片與液晶配向軸的夾角 β 為 [填空] 030456090120180 度 。",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q004.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "起偏片與檢偏片的夾角 χ 為 [90] 度，而 起偏片與液晶配向軸的夾角 β 為 [45] 度 。",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab26_light_intensity_slm_q005",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "self_check",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，雷射光的透射率公式(1)在起偏片與檢偏片夾角 χ 為 [填空] 030456090120180 度時，會簡化成公式(2)若要使透射率 TP = 1，(2)式中的 sin (2β) 必須等於[填空] -101 ，這會對應到兩種情況：Case 1: 角度 β = [填空] 030456090120180 度，此時偏片的穿透軸平行液晶的extraordinary axis；Case 2: 角度 β = [填空] 030456090120180 度，此時偏片的穿透軸平行液晶的ordinary axis；",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q005.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "matching",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab26_light_intensity_slm_q006",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "single",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，施加電常會改變液晶的折射率橢球方向，進而改變折射率大小，這種現象稱為：",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab26_light_intensity_slm_q007",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "multiple",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，以下描述是關於液晶的折射率橢球與外加電場的關係，那些是正確的？ (複選；每答錯一項倒扣20%)",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab26_light_intensity_slm_q008",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "multiple",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，尋常光(ordinary ray)與非尋常光(extraordinary ray)對應的折射率分別為 no 及 ne。以下關於 no 及 ne 的敘述何者正確？ (複選；答錯每一項倒扣20%)",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, B, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab26_light_intensity_slm_q009",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "single",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，我們是採用以下哪一種方式來改變液晶的外加電場？",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab26_light_intensity_slm_q010",
+    "chapterId": "lab26_light_intensity_slm",
+    "chapterTitle": "Lab26 光強度量測-SLM",
+    "type": "single",
+    "questionText": "在《Exp.26 SLM-光強度的量測》實驗中，我們在EDK程式中設定灰階值的範圍是多少？",
+    "questionImage": "/questions/lab26_light_intensity_slm/lab26_light_intensity_slm_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "E",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "light-intensity",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q001",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "self_check",
+    "questionText": "在實驗中，單狹縫繞射的公式如課本(4)所示：其中各符號分別代表那些物理量？ λ = [填空] 狹縫至螢幕距離SLM像素大小透鏡之焦距光源波長 a = [填空] 狹縫之寬度狹縫之間距CCD像素大小SLM像素大小 f = [填空] 狹縫至螢幕距離SLM像素大小透鏡之焦距光源波長 Δys = [填空] 第±1階亮紋間距中央亮紋之寬度第±1階暗紋間距",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q001.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": true,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題在官方來源中未抽出 ANS 文字，暫列為真正待補答案。"
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q002",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "self_check",
+    "questionText": "在狹縫繞射實驗中，光源波長λ 、狹縫寬度a、透鏡焦距f 及螢幕上第±1階暗紋的間距Δy需滿足實驗課本上的單狹縫繞射公式(4)。問題1：在其他條件不變下，狹縫寬度變小，繞射圖形會 [填空] 收縮不變放寬 問題2：在其他條件不變下，將光源換成紅光雷射，繞射圖形會 [填空] 收縮不變放寬",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q002.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "text",
+    "officialAnswerText": "正確答案是： 在狹縫繞射實驗中，光源波長λ 、狹縫寬度a、透鏡焦距f 及螢幕上第±1階暗紋的間距Δy需滿足實驗課本上的單狹縫繞射公式(4)。 問題1：在其他條件不變下，狹縫寬度變小，繞射圖形會 [放寬] 問題2：在其他條件不變下，將光源換成紅光雷射，繞射圖形會 [放寬]",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題有官方標準答案，但不屬於可自動評分選擇題，請自行核對。"
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q003",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "single",
+    "questionText": "在Exp.27 SLM-狹縫繞射與干涉實驗中，焦距12.5 cm的透鏡應擺放在圖中哪一個位置？",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q003.png",
+    "choices": [
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q004",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "single",
+    "questionText": "在Exp.27 SLM-狹縫繞射與干涉實驗中，我們以哪一種裝置來量測單狹縫繞射圖形的亮度空間分佈？",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q004.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q005",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "single",
+    "questionText": "在Exp.27 SLM-狹縫的繞射與干涉實驗的影片中，助教在EDK程式中將狹縫的寬度設定為多少pixel?",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q006",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "multiple",
+    "questionText": "以下關於單狹縫繞射圖形的敘述，何者正確？(複選，答錯每項倒扣20%)",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, B, D, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q007",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "single",
+    "questionText": "在Exp.27 SLM-狹縫的繞射與干涉實驗的影片中，兩個狹縫的間距在EDK程式中設定為多少20 pixels，相當於多少μm ?",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q008",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "multiple",
+    "questionText": "以下關於單狹縫繞射圖形的敘述，何者正確？(複選，答錯每項倒扣20%)",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "answer": [
+      "A",
+      "B",
+      "E"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, B, E",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q009",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "self_check",
+    "questionText": "本實驗在推導繞射及干涉公式時，均採用了小角度近似 sin θ ~ θ (以徑度表示) 。請求出當 θ 為10° 時，此近似的百分誤差為多少%，即(答案請四捨五入至小數點後2位)",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q009.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "calculation",
+    "officialAnswerText": "0.5095",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為計算題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "lab27_slit_diffraction_interference_q010",
+    "chapterId": "lab27_slit_diffraction_interference",
+    "chapterTitle": "Lab27 狹縫繞射與干涉-SLM",
+    "type": "self_check",
+    "questionText": "在單狹縫繞射實驗中，狹縫寬度為64 μm、透鏡焦距為12.5 cm，若測得螢幕上第±1階暗紋的間距為2.1 mm，則計算求得的波長應為多少nm? (注意單位的換算；答案請四捨五入至小數點後1位)",
+    "questionImage": "/questions/lab27_slit_diffraction_interference/lab27_slit_diffraction_interference_q010.png",
+    "choices": [],
+    "answer": [],
+    "isAutoGradable": false,
+    "officialAnswerType": "calculation",
+    "officialAnswerText": "537.6",
+    "officialAnswerSource": "All_Lab_Q&A.zip",
+    "difficulty": "medium",
+    "tags": [
+      "diffraction",
+      "interference",
+      "slm"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false,
+    "reviewNote": "此題為計算題，有官方標準答案，但目前不納入自動評分。"
+  },
+  {
+    "id": "quiz0623_mixed_q001",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "我們會說台灣電力公司供給的電壓為110V，請問110V的明確意義為何？ We always say the electicity applied by power companyis 110 V. What is the clear meaning of 110V?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q001.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q002",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "電阻係數/電阻率的單位為何？ What is the unit of resistivity?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q002.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q003",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電阻、電容實驗中，當色碼電阻色環為綠藍橙金，其電阻值是? In resistance and capacitance experiments，the color code of the resistor is green, blue, orange and gold. What is its resistance?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q003.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q004",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電阻和電容的實驗中，如下圖，當檢流計的電流為零時表示？ In the resistance and capacitance experiment, as shown in the following figure , when the reading of the galvanometer is zero, that means",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q004.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q005",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電阻和電容的實驗中，如下圖，若C1 = 8 μF，移動B調整至三用電錶的電流為零時，MB的長度為80 cm，NB的長度為20 cm，則C2 =？In the resistance and capacitance experiment is shown in the following figure . If C1 = 8 μF and the position of B is adjusted until the current reading of the multimeter is zero, the length of MB is 80 cm, and the length of NB is 20 cm, then C2 =?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q005.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q006",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電阻和電容的實驗中，使用函數信號產生器輸出不同頻率時，其對實驗量測結果的影響為何？ In the resistance and capacitance experiment, if we change the frequency of the signal, what effect does it have on the measurement results?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q006.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q007",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "某一電容若標示為753K，則其電容值大小為? If a capacitor is marked as 753K, what is its capacitance value?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q007.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q008",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電阻和電容實驗中，當用惠司同電橋量測電容時所使用的電源必須為下列何者? In the resistance and capacitance experiment, Which of the following must be the power source used when measuring capacitance with the Wheatstone bridge?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q008.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q009",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電磁感應的實驗數據分析圖中，其縱軸表示為何？ In the electromagnetic induction experimental of data chart , what is the vertical axis?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q009.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q010",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "電磁感應實驗中沒有用到的儀器是? Which instrument is not used in the electromagnetic induction experiment?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q010.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q011",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電磁感應實驗中，常會發現第二個峰值會大於第一個峰值，下列何者為造成其現象之原因? In electromagnetic induction experiments, we know that the second peak is greater than the first peak. Which of the following is the cause of its phenomenon?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q011.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q012",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "理想電感L的感抗(inductive reactance)為? What is the inductive reactance of the ideal inductor L",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q012.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q013",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在電磁感應實驗中，當磁鐵的N極向下接近線圈面時，視角由上往下看時，可知其感應電流之方向應是? In electromagnetic induction experiments,when the N pole of the magnet is close to the coil, what is the direction of the induced current from magnet drop side?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q013.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q014",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "RLC串聯電路共振的條件為?(註：Z=阻抗，XC=容抗，R=電抗，XL=感抗) What is Z of RLC circuit at the resonant frequency (Note: Z=impedance, XC=capacitive reactance, R=reactive reactance, XL=inductive reactance)",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q014.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q015",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在RLC串聯共振實驗中，關於下圖兩共振曲線的說明何者正確? In the RLC series resonance experiment which of the following statement is correct with the curve ?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q015.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q016",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下圖為RLC串聯共振之線路圖，實驗量測時，為何量取電阻兩端的電位差即代表整個系統的電位差? The following figure is the RLC resonance circuit diagram. During the experimental measurement, why measure electric potential across the resistor can represent the electric potential of whole system.?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q016.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q017",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在RLC串聯共振實驗中，若 是共振頻率，Δf是共振頻寬，則品質因數Q的定義為何？ In the RLC series resonance experiment. If is the resonance frequency and Δf is the resonance bandwidth, what is the definition of the quality factor Q?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q017.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q018",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在馬呂士定律-APP實驗中，可知強度關係式為 ，則公式中θ值代表? In the APP-Malus’s Law experiment, we can see that the Light intensity relationship is , then what does the value of θ in the formula represent?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q018.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q019",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在基本交流電路實驗中，關於R、L、C被動元件串接於正弦交流電源之描述何者正確？ In the basic AC circuit experiment which description is correct about R, L, C passive components connected in series with AC power ?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q019.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q020",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下列在APP-馬呂士定律實驗中的注意事項，何者正確? Which of the following precaution in the APP-Malus’s Law experiment is correct?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q020.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q021",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下圖已知R1 = 20.0 Ω , R2 = 50.0 Ω , R3 = 200.0 Ω , ε1+ε2 = 15.0 V，則可知CD端電壓為？ The following figure shows that R1 = 20.0 Ω, R2 = 50.0 Ω, R3 = 200.0 Ω, ε1+ε2 = 15.0 V, then the voltage VCD is?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q021.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q022",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下圖已知R1 = 20.0 Ω , R2 = 50.0 Ω , R3 = 200.0 Ω , ε1+ε2 = 15.0 V，流經EF端電流為? The following figure shows that R1 = 20.0 Ω, R2 = 50.0 Ω, R3 = 200.0 Ω, ε1+ε2 = 15.0 V,what is the current through EF?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q022.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q023",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "關於SLM-振幅調制器中，在量測光強度時，在光功率計前方擺放一個透鏡的原因為?In the experiment of SLM-amplitude modulator what is the reason for placing a lens in front of an optical power meter when measuring light intensity?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q023.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q024",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "已知R1 = 20.0 Ω , R2 = 50.0 Ω , R3 = 200.0 Ω , ε1+ε2 = 15.0 V若假設從A點流往B電流為，從C點流往D點電流為，則對迴路ABDCA而言下列式子何者正確?If the current passing through point A to point B is assumed to be and the current passing through point C to point D is , which of the following equation is correct for loop ABDCA?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q024.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q025",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下列有關克希荷夫定律的敘述何者為非？ Which of the following statement about Kirchhoff's law is wrong?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q025.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q026",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "關於SLM-振幅調制器中，各項操作的解釋何者為正確? In the experiment - SLM-amplitude modulator, what is the correct explanation for each step?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q026.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q027",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "關於SLM-振幅調制器中，此實驗中改變灰階值是在改變液晶的？ In the experiment of SLM-Amplitude Modulator, changing the gray scale value in this experiment would change which property of the liquid crystal?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q027.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q028",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在SLM-振幅調制實驗做出的曲線圖中，光功率最大對應的灰階值代表入射光在此系統設置下擁有? In the graph created in the SLM -amplitude modulator, the grayscale value corresponding to the maximum optical power represents that the incident light has?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q028.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q029",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "示波器在量測時，若螢幕波形呈現一直線不斷閃爍，無法靜止，可能是下列何者原因造成? If a signal on the screen of an oscilloscope is flickering and unstable, which of the following may be the cause?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q029.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q030",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下列有關示波器上面的功能操作說明，何者有誤? What is wrong with the following operation instructions on the oscilloscope?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q030.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q031",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在示波器實驗中，沒有使用到下列哪個儀器？ In the oscilloscope experiment, which of the following instruments was not used?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q031.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q032",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "有關示波器中經常使用峰對峰值測量電壓，即 值，與一般三用電錶所測量的 值不同，它們之間的關係下列敘述何者為真？ The oscilloscope often uses the peak-to-peak voltage, that is, the value, which is different from the value measured by a digital multimeter. What is the relationship between them?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q032.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q033",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在基本交流電路的相差量測中，示波器螢幕顯示如右圖。則此時CH1信號與CH2信號的相差為？ When measuring phase difference of a basic AC circuit, the oscilloscope screen displays as shown on the right. What is the phase difference between the CH1 signal and the CH2 signal?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q033.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q034",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "multiple",
+    "questionText": "在量測磁場實驗中，若線圈匝數及電流不變，在兩線圈通以反向電流(如下圖)，若在中心區域放入一指北針(指針起始指向右方軸向，已去除環境磁場)，則指針會偏轉幾度? In the APP- magnetic field measurement experiment, if the turns of coil and current keep the same, and two coils carry an equal current flowing in the opposition direction (as shown below). If a compass is placed in the center area (In the beginning, the pointer points to the right and we zero out the background noise). What is the angle of deflection of the pointer ?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q034.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A",
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A, D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q035",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "關於SLM架構各元件的說明，何者錯誤? In the SLM introduction, which of the following descriptions is incorrect?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q035.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q036",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "今將電阻絲拉長為原長之兩倍，體積維持不變，若材料沒有損耗，則電阻值應為原來的幾倍？ The length of a resistor is L. If we stretch the resistor to let the length of that resistor be 2L but keep the same volume. What is the resistance of that resistor now comparing to the original resistance value?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q036.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q037",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "理想電容C的容抗(capacitive reactance)為? What is the capacitive reactance of the ideal capacitor C?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q037.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q038",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在基本交流電路實驗中，下列那一項儀器沒有使用到? In the basic AC circuit experiment, which of the following instruments was not used?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q038.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q039",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "基本交流電路實驗中，量測線路圖如下，量測時的接線接法，何者正確(訊號源接地端在c點，選項敘述後者表量測儀器接地端)? In the basic AC circuit experiment, the circuit diagram is as below. What is the correct connection during the measurement?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q039.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q040",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "基本交流電路實驗中，調整頻率為730HZ時，發現該頻率為此電路的共振頻率，則表示哪兩段電壓相同? In the basic AC circuit experiment, if the frequency is the resonance frequency, which two voltage are the same?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q040.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": true
+  },
+  {
+    "id": "quiz0623_mixed_q041",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "關於APP-布魯斯特角實驗，其角度關係，何者正確?The experimental APP-Brewster’s angle ,Which angle relationship is correct in this experiment?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q041.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q042",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "APP-布魯斯特角實驗的儀器有1.起偏片、2.半圓形待測物、3.雷射、4.小圓柱透鏡，請排出正確擺設順序? C The instruments for APP-Brewster’s angle are 1. Polarizer, 2. Object, 3. Laser, 4. Cylindrical lens. The order of this 4 components is?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q042.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q043",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下列何者是在「克希荷夫定律」實驗時，沒有直接量測並紀錄的數據？ Which of the following physical quantity is the one that you did not directly measure in Kirchhoff's law experiment?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q043.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q044",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "RLC串聯電路中不會隨電源訊號頻率改變的是哪一物理量？ What physical quantity in the RLC resonant circuit experiment is not changed when the frequency changes?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q044.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q045",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在SLM光強度的量測-振幅調制器實驗中，穿透率與灰階值的關係式為何？ What is the relationship between transmittance and grayscale value in the measurement of SLM light intensity-amplitude modulator experiment?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q045.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q046",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "示波器不可以直接量測何種物理量？ What kind of physical quantity that the oscilloscope cannot directly measure?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q046.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "C"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "C",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q047",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "在量測磁場實驗中，移動可變電阻是為了改變? In the APP- magnetic field measurement experiment, change resistance can also change?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q047.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "B"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "B",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q048",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "下列關於各儀器使用方法，何者有誤? Which of the following is incorrect ?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q048.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q049",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "使用桌上型三用電表來測量某一交流電壓時，顯示幕上所顯示的數字是代表為? When using a multimeter to measure an AC voltage, what does the value on the indicator mean ?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q049.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "D"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "D",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  },
+  {
+    "id": "quiz0623_mixed_q050",
+    "chapterId": "quiz0623_mixed",
+    "chapterTitle": "小考",
+    "type": "single",
+    "questionText": "我們在電磁感應實驗中將實驗結果繪圖，並量測圖中曲線截面積的大小。此截面積的單位為何？ We plot the experimental results in the electromagnetic induction experiment and measure the size of the curve area in the graph. What is the unit of this area?",
+    "questionImage": "/questions/quiz0623_mixed/quiz0623_mixed_q050.png",
+    "choices": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": [
+      "A"
+    ],
+    "isAutoGradable": true,
+    "officialAnswerType": "choice",
+    "officialAnswerText": "A",
+    "officialAnswerSource": "iLearn review",
+    "difficulty": "medium",
+    "tags": [
+      "mixed"
+    ],
+    "needsAnswerReview": false,
+    "needsTypeReview": false,
+    "needsImageReview": false
+  }
+]

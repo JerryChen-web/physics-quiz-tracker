@@ -1,0 +1,29 @@
+{
+  "name": "physics-quiz-tracker",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --configLoader runner",
+    "build": "tsc --noEmit && vite build --configLoader runner",
+    "preview": "vite preview --configLoader runner",
+    "ingest": "python scripts/ingest_zip.py",
+    "generate": "python scripts/generate_questions_json.py",
+    "validate-data": "python scripts/validate_public_data.py",
+    "privacy-scan": "python scripts/privacy_scan.py",
+    "serve:dist": "node scripts/serve_dist_preview.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "lucide-react": "^0.468.0",
+    "recharts": "^2.13.3",
+    "vite": "^6.0.1",
+    "typescript": "^5.7.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1"
+  }
+}
